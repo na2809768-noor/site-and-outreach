@@ -10,6 +10,28 @@ export default function Home() {
    <p>
     I am looking for a Web Development Internship where I can contribute to real-world projects, build useful web applications, and grow as a professional developer.
   </p>
+  <h2>Aman Estate</h2>
+
+<p>
+  <strong>What.</strong> Developed a MERN-based real estate application that
+  allows users to explore property listings, search and filter properties,
+  and manage their own listings.
+</p>
+
+<p>
+  <strong>Why.</strong> Built this project to create a simple platform where
+  users can discover properties and manage listings in one place.
+</p>
+
+<p>
+  <strong>Result.</strong> Implemented user authentication, property listing
+  management, and search and filter functionality using React, Node.js,
+  Express, and MongoDB.
+</p>
+  
+
+
+
       {/* YOUR TURN end home-hero */}
       {/* YOUR TURN start project-cards */}
       {null}
