@@ -2,9 +2,7 @@
 
 I am a BS IT student and web developer who builds modern web applications using React, Node.js and MongoDB. I am looking for a Web Development Internship where I can learn, contribute and work on real-world projects.
 
-# About
 
-While building my Aman Estate project, I faced problems connecting the frontend with the backend API. I investigated the API routes and deployment settings to find the issue. This experience improved my debugging and problem-solving skills.
 
 # Aman Estate
 
@@ -28,4 +26,4 @@ While building my Aman Estate project, I faced problems connecting the frontend 
 
 # The ask
 
-Contact me at YOUR_EMAIL about a Web Development Internship.
+Contact me at na2809768@gmail.com about a Web Development Internship.
