@@ -5,33 +5,34 @@ export default function Home() {
     <main>
       {/* YOUR TURN start home-hero */}
       <h1>
-    I am a BS IT student who built a MERN real estate project called Aman Estate.
-  </h1>
+  BS IT student focused on building useful and user-friendly web applications.
+</h1>
    <p>
     I am looking for a Web Development Internship where I can contribute to real-world projects, build useful web applications, and grow as a professional developer.
   </p>
   <h2>Aman Estate</h2>
 
 <p>
-  <strong>What.</strong> Developed a MERN-based real estate application that
-  allows users to explore property listings, search and filter properties,
-  and manage their own listings.
+  <strong>Result.</strong> The platform allows users to browse homes,
+  view property details, and publish their own listings.
 </p>
 
 <p>
-  <strong>Why.</strong> Built this project to create a simple platform where
-  users can discover properties and manage listings in one place.
+  <strong>Why.</strong> The goal was to make finding and sharing properties
+  easier through one platform.
 </p>
 
 <p>
-  <strong>Result.</strong> Implemented user authentication, property listing
-  management, and search and filter functionality using React, Node.js,
-  Express, and MongoDB.
+  <strong>What.</strong> A MERN-based real estate website featuring user
+  authentication, property images, listing management, and search filters.
 </p>
-  
 
-
-
+<p>
+  <strong>Link.</strong>{" "}
+  <a href="https://aman-estate-web.vercel.app/" target="_blank" rel="noreferrer">
+    View Aman Estate
+  </a>
+</p>
       {/* YOUR TURN end home-hero */}
       {/* YOUR TURN start project-cards */}
       {null}
