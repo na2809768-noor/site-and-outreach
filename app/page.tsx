@@ -1,3 +1,4 @@
+
 import { projects } from "../projects";
 
 export default function Home() {
@@ -5,35 +6,50 @@ export default function Home() {
     <main>
       {/* YOUR TURN start home-hero */}
       <h1>
-  BS IT student focused on building useful and user-friendly web applications.
-</h1>
-   <p>
-    I am looking for a Web Development Internship where I can contribute to real-world projects, build useful web applications, and grow as a professional developer.
-  </p>
-  <h2>Aman Estate</h2>
+        Building Useful Web Applications for Real-World Needs
+      </h1>
 
-<p>
-  <strong>Result.</strong> The platform allows users to browse homes,
-  view property details, and publish their own listings.
-</p>
+      <p>
+        BS IT student with a focus on web development,
+        creating responsive and user-friendly web applications.
+      </p>
 
-<p>
-  <strong>Why.</strong> The goal was to make finding and sharing properties
-  easier through one platform.
-</p>
+      <p>
+        Seeking a Web Development Internship to contribute
+        to real-world projects, gain practical experience,
+        and grow as a developer.
+      </p>
 
-<p>
-  <strong>What.</strong> A MERN-based real estate website featuring user
-  authentication, property images, listing management, and search filters.
-</p>
+      <h2>Aman Estate – Real Estate Platform</h2>
 
-<p>
-  <strong>Link.</strong>{" "}
-  <a href="https://aman-estate-web.vercel.app/" target="_blank" rel="noreferrer">
-    View Aman Estate
-  </a>
-</p>
+      <p>
+        <strong>What:</strong> A MERN-based real estate platform
+        with user authentication, property listings, image uploads,
+        listing management, and search filters.
+      </p>
+
+      <p>
+        <strong>Why:</strong> Designed to make property searching
+        and listing management simple and convenient.
+      </p>
+
+      <p>
+        <strong>Result:</strong> Provides users with one platform
+        to explore properties, view details, and publish their
+        own listings.
+      </p>
+
+      <p>
+        <a
+          href="https://aman-estate-web.vercel.app/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          View Aman Estate
+        </a>
+      </p>
       {/* YOUR TURN end home-hero */}
+
       {/* YOUR TURN start project-cards */}
       {null}
       {/* YOUR TURN end project-cards */}
