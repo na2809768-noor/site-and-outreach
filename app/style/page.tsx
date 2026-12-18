@@ -1,3 +1,4 @@
+
 import VarChip from "../../components/VarChip";
 
 export const metadata = { title: "Style" };
@@ -9,7 +10,32 @@ const OTHER = ["--measure", "--leading", "--border-width", "--focus-width", "--f
 
 // YOUR TURN start decisions
 // Chapter 2.13. Write your four decisions. Each has a choice, a reason and what you rejected.
-const decisions: { title: string; choice: string; reason: string; rejected: string }[] = [];
+const decisions: { title: string; choice: string; reason: string; rejected: string }[] = [
+  {
+    title: "1. Type",
+    choice: "Literata, a readable serif typeface.",
+    reason: "I use one typeface with regular and bold weights to keep my portfolio consistent and make headings and project descriptions easy to read.",
+    rejected: "I rejected using multiple typefaces because they could make the design inconsistent."
+  },
+  {
+    title: "2. Space",
+    choice: "Seven spacing steps from 0.25rem to 6rem.",
+    reason: "Small gaps keep related details together inside my Aman Estate project, while larger gaps separate projects and sections.",
+    rejected: "I rejected using the same gap everywhere because it would make related and separate content look too similar."
+  },
+  {
+    title: "3. Colour",
+    choice: "Palette A, Green paper, with accent colour #17604a.",
+    reason: "The accent has a 6.60:1 contrast ratio against the background #eef2ec. I use it on the main heading so visitors know where to look first.",
+    rejected: "I rejected the warmer clay and blue palettes to keep one consistent green colour identity."
+  },
+  {
+    title: "4. My own element",
+    choice: "A short About section showing my debugging experience.",
+    reason: "My content says: 'I investigated the API routes and deployment settings to find the issue.' This gives internship recruiters a real example of my problem-solving work instead of only listing technical skills.",
+    rejected: "I rejected a generic welcome message because it would not show evidence of my actual development experience."
+  }
+];
 // YOUR TURN end decisions
 
 export default function StylePage() {

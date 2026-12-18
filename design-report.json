@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "widths": [
+    375,
+    1280
+  ],
+  "pages": {
+    "/": {
+      "375": {
+        "sizes": [
+          18,
+          24,
+          32
+        ],
+        "ratio": {
+          "best": 1.333,
+          "largest_gap": 0,
+          "ratios": [
+            1.333,
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 39.88,
+          "max": 39.88
+        },
+        "spacing_share": 0.778,
+        "contrast_failures": []
+      },
+      "1280": {
+        "sizes": [
+          18,
+          32,
+          42.67
+        ],
+        "ratio": {
+          "best": 1.54,
+          "largest_gap": 0.238,
+          "ratios": [
+            1.778,
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 140.44,
+          "max": 140.44
+        },
+        "spacing_share": 0.778,
+        "contrast_failures": []
+      },
+      "accessibility": 90
+    },
+    "/blog": {
+      "375": {
+        "sizes": [
+          18,
+          32
+        ],
+        "ratio": {
+          "best": 1.778,
+          "largest_gap": 0,
+          "ratios": [
+            1.778
+          ]
+        },
+        "measure_ch": {
+          "min": 39.88,
+          "max": 39.88
+        },
+        "spacing_share": 0.667,
+        "contrast_failures": []
+      },
+      "1280": {
+        "sizes": [
+          18,
+          42.67
+        ],
+        "ratio": {
+          "best": 2.371,
+          "largest_gap": 0,
+          "ratios": [
+            2.371
+          ]
+        },
+        "measure_ch": {
+          "min": 140.44,
+          "max": 140.44
+        },
+        "spacing_share": 0.667,
+        "contrast_failures": []
+      },
+      "accessibility": 95
+    },
+    "/style": {
+      "375": {
+        "sizes": [
+          13.5,
+          18,
+          24,
+          32
+        ],
+        "ratio": {
+          "best": 1.333,
+          "largest_gap": 0,
+          "ratios": [
+            1.333,
+            1.333,
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 39.88,
+          "max": 39.88
+        },
+        "spacing_share": 0.793,
+        "contrast_failures": []
+      },
+      "1280": {
+        "sizes": [
+          13.5,
+          18,
+          24,
+          32,
+          42.67
+        ],
+        "ratio": {
+          "best": 1.333,
+          "largest_gap": 0,
+          "ratios": [
+            1.333,
+            1.333,
+            1.333,
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 140.44,
+          "max": 140.44
+        },
+        "spacing_share": 0.793,
+        "contrast_failures": []
+      },
+      "accessibility": 95
+    }
+  },
+  "skipped": [
+    {
+      "path": "/about",
+      "reason": "no body text"
+    },
+    {
+      "path": "newest article",
+      "reason": "no article yet"
+    }
+  ],
+  "accessibility": 90
+}
