@@ -34,9 +34,16 @@ export default function About() {
           Node.js, Express, and MongoDB, including a full-stack
           real estate application.
         </p>
+        <p>
+  I am currently seeking a Web Development Internship
+  where I can contribute to real projects and improve
+  my development skills.
+</p>
+
+<a href="mailto:na2809768@gmail.com">Email me</a>
       </div>
             {/* YOUR TURN end about-body */}
-    
+     
     </main>
   );
 }
