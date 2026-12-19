@@ -1,5 +1,60 @@
 
 /* YOUR TURN start home-styles */
+/* YOUR TURN start home-styles */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a:focus-visible {
+  outline: var(--focus-width) solid var(--accent);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: var(--leading);
+}
+
+main {
+  display: grid;
+  gap: var(--space-4);
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: var(--space-4);
+}
+
+h1 {
+  color: var(--accent);
+}
+
+p {
+  color: var(--muted);
+}
+
+ul {
+  display: grid;
+  gap: var(--space-3);
+  list-style: none;
+}
+
+li {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: var(--border-width) solid var(--muted);
+}
+
+a {
+  color: var(--accent);
+}
+/* YOUR TURN end home-styles */
 /* Chapter 3.4. Start with * { margin: 0; padding: 0; } and give every gap back from a variable. */
 /* YOUR TURN end home-styles */
 
@@ -27,3 +82,4 @@ h3 {
 code {
   font-size: var(--size--1);
 }
+ 
