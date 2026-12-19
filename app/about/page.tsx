@@ -4,6 +4,7 @@ export const metadata = { title: "About" };
 export default function About() {
   return (
     <main>
+      {/* Photo decision: no photo for this portfolio. */}
       {/* YOUR TURN start about-body */}
       <h1>About</h1>
 
