@@ -15,7 +15,7 @@
 - Problem: what you expected, what happened
 - What I tried: two or three attempts, including failures, with the command or output
 - What worked and why
-- What I would do differently
+- What I would do differently 
 ## Three questions
 
 1. Does it carry information?
