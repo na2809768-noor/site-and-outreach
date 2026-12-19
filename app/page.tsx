@@ -14,13 +14,35 @@ export default function Home() {
 </p>
 
 <a href="mailto:na2809768@gmail.com">
-  YOUR_EMAIL
+ na2809768@gmail.com
 </a>
       {/* YOUR TURN end home-hero */}
 
-      {/* YOUR TURN start project-cards */}
-      {null}
-      {/* YOUR TURN end project-cards */}
+      
+{/* YOUR TURN start project-cards */}
+<h2>My Projects</h2>
+
+<ul>
+  {projects.map((p) => (
+    <li key={p.title}>
+      <h3>{p.title}</h3>
+
+      <p><strong>What:</strong> {p.what}</p>
+      <p><strong>Why:</strong> {p.why}</p>
+      <p><strong>Result:</strong> {p.result}</p>
+
+      {p.link ? (
+        <a href={p.link} target="_blank" rel="noreferrer">
+          View {p.title}
+        </a>
+      ) : (
+        <p>{p.noLinkReason}</p>
+      )}
+    </li>
+  ))}
+</ul>
+{/* YOUR TURN end project-cards */}
+
     </main>
   );
 }
