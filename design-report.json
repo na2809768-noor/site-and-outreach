@@ -97,51 +97,6 @@
       "375": {
         "sizes": [
           18,
-          24,
-          32
-        ],
-        "ratio": {
-          "best": 1.333,
-          "largest_gap": 0,
-          "ratios": [
-            1.333,
-            1.333
-          ]
-        },
-        "measure_ch": {
-          "min": 28.07,
-          "max": 28.07
-        },
-        "spacing_share": 1,
-        "contrast_failures": []
-      },
-      "1280": {
-        "sizes": [
-          18,
-          32,
-          42.67
-        ],
-        "ratio": {
-          "best": 1.54,
-          "largest_gap": 0.238,
-          "ratios": [
-            1.778,
-            1.333
-          ]
-        },
-        "measure_ch": {
-          "min": 62.65,
-          "max": 62.65
-        },
-        "spacing_share": 1,
-        "contrast_failures": []
-      },
-      "accessibility": 100
-    },
-    "/blog/hello-sample": {
-      "375": {
-        "sizes": [
-          18,
           32
         ],
         "ratio": {
@@ -231,6 +186,11 @@
       "accessibility": 100
     }
   },
-  "skipped": [],
+  "skipped": [
+    {
+      "path": "newest article",
+      "reason": "no article yet"
+    }
+  ],
   "accessibility": 95
 }
