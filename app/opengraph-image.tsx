@@ -6,7 +6,13 @@ export const contentType = "image/png";
 
 // YOUR TURN start og-text
 // Chapter 3.8. Put your name and your one line here. Use raw colours from your variables.
-const CARD = { name: "Your name here", line: "Your one line here", bg: "#ffffff", ink: "#000000", accent: "#000000" };
+const CARD = {
+  name: "Noor Amina",
+  line: "BS IT Student | React & MERN Stack Developer",
+  bg: "#eef2ec",
+  ink: "#111c15",
+  accent: "#17604a",
+};
 // YOUR TURN end og-text
 
 export default function Image() {

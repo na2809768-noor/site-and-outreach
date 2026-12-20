@@ -13,10 +13,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!post) return {};
 
-  return {
+  const description = firstSentence(post.body);
+
+return {
+  title: post.title,
+  description,
+  openGraph: {
+    type: "article",
     title: post.title,
-    description: firstSentence(post.body),
-  };
+    description,
+    url: "/blog/" + slug,
+  },
+};
 }
 // YOUR TURN end article-metadata
 
@@ -46,3 +54,4 @@ export default async function Article({ params }: Props) {
   );
 }
 // YOUR TURN end article
+ 
