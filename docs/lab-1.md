@@ -26,3 +26,6 @@ It is for recruiters who want to understand my development skills and projects.
 
 3. Does it come from my own content?
 Yes, my portfolio includes my own projects, project descriptions and career goals.
+## About page reflection (chapter 3.5)
+
+I shortened my About story to focus on one real project instead of general statements about learning web development. I included the problem my uncle faced at his food court, the calculator website I built, and the fact that it is still being used. This makes my story more specific and shows practical experience.
