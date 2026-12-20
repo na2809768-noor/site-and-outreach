@@ -60,7 +60,9 @@ a {
 
 /* YOUR TURN start about-styles */
 
-
+ .article-body {
+  max-width: var(--measure);
+}
 .about-text {
   max-width: var(--measure);
 }
