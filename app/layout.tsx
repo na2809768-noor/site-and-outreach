@@ -16,10 +16,26 @@ const font = Literata({
 });
 // YOUR TURN end font
 
+
 // YOUR TURN start site-metadata
-// Chapter 3.8. Export metadata with metadataBase, a title template, a description and openGraph.
-export const metadata: Metadata = {};
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl()),
+  title: {
+    default: "Noor Amina | Web Developer",
+    template: "%s | Noor Amina",
+  },
+  description:
+    "I am a BS IT student building practical web applications with React and the MERN stack. Explore my projects and web development articles.",
+  openGraph: {
+    url: siteUrl(),
+    title: "Noor Amina | Web Developer",
+    description:
+      "I am a BS IT student building practical web applications with React and the MERN stack. Explore my projects and web development articles.",
+    type: "website",
+  },
+};
 // YOUR TURN end site-metadata
+
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
@@ -28,7 +44,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <header>
           <Link href="/" className="site-name">
             {/* YOUR TURN start site-name */}
-            Your name
+            Noor Amina
             {/* YOUR TURN end site-name */}
           </Link>
           <nav aria-label="Main">
