@@ -44,7 +44,7 @@ export default function About() {
 <a href="mailto:na2809768@gmail.com">Email me</a>
       </div>
             {/* YOUR TURN end about-body */}
-    
+     
     </main>
   );
 }

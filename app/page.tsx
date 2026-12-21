@@ -42,7 +42,7 @@ export default function Home() {
   ))}
 </ul>
 {/* YOUR TURN end project-cards */}
-
+ 
     </main>
   );
 }
