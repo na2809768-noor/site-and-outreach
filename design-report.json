@@ -138,17 +138,21 @@
       },
       "accessibility": 100
     },
-    "/blog/fixing-wrong-vercel-url": {
+    "/blog/fix-npm": {
       "375": {
         "sizes": [
+          13.5,
           18,
+          24,
           32
         ],
         "ratio": {
-          "best": 1.778,
+          "best": 1.333,
           "largest_gap": 0,
           "ratios": [
-            1.778
+            1.333,
+            1.333,
+            1.333
           ]
         },
         "measure_ch": {
@@ -160,14 +164,16 @@
       },
       "1280": {
         "sizes": [
+          13.5,
           18,
           32,
           42.67
         ],
         "ratio": {
-          "best": 1.54,
-          "largest_gap": 0.238,
+          "best": 1.468,
+          "largest_gap": 0.31,
           "ratios": [
+            1.333,
             1.778,
             1.333
           ]
