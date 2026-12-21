@@ -13,3 +13,8 @@ For each article, three lines: what it is about, what you cut, what was hard.
 - About: Queue Doctor reported the same 50 stuck jobs four times because I paged by rows kept, not rows read.
 - Cut: twenty minutes of reading about distinct that led nowhere.
 - Hard: keeping it short. The bug was one line and the story wanted to be longer.
+## Article 3: Fixing Playwright Chromium Installation Error
+
+- About: I wrote about fixing a Playwright Chromium installation error caused by low disk space on the C: drive.
+- Cut: I removed repeated explanations about the disk space problem and environment variables.
+- Hard: The hardest part was explaining why Playwright needed separate browser and temporary file locations.
