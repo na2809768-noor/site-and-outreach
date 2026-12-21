@@ -12,7 +12,7 @@ const CARD = {
   bg: "#eef2ec",
   ink: "#111c15",
   accent: "#17604a",
-};
+}; 
 // YOUR TURN end og-text
 
 export default function Image() {

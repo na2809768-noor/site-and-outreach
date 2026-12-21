@@ -23,7 +23,7 @@ export default function BlogIndex() {
       </li>
     ))}
   </ul>
-)}
+)} 
       {/* YOUR TURN end post-list */}
     </main>
   );

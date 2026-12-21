@@ -32,3 +32,7 @@ I shortened my About story to focus on one real project instead of general state
 ### 03.07 — Build the blog index and article page
 
 The blog index and generateStaticParams() must use the same filtered listPosts() result. Otherwise, a draft could be hidden from the blog list but still have an accessible page, or a listed post might not have a generated page. Using the same filter keeps both consistent.
+
+## 03.11 — Write your second article
+
+On day one, I would tell myself to check the exact error message first and understand which command or configuration is causing the problem before changing anything.
