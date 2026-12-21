@@ -18,3 +18,11 @@ For each article, three lines: what it is about, what you cut, what was hard.
 - About: I wrote about fixing a Playwright Chromium installation error caused by low disk space on the C: drive.
 - Cut: I removed repeated explanations about the disk space problem and environment variables.
 - Hard: The hardest part was explaining why Playwright needed separate browser and temporary file locations.
+
+## Fixing npm Commands Blocked by PowerShell
+
+About: How I fixed PowerShell blocking npm commands by using `npm.cmd`.
+
+Cut: Repeated explanation about npm being installed and the project setup not being broken.
+
+Hard: Explaining why `npm.cmd` worked without changing the PowerShell execution policy.
