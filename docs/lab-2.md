@@ -3,5 +3,8 @@
 Notes for chapters 4.4 to 4.11.
 
 - Neon project name, region and the two branch names (never a connection string):
+Project: my-neon-project
+Region: AWS Asia Pacific 1 (Singapore)
+Branches: production, dev
 - The database-down result, in words:
 - The fixture result:
