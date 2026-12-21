@@ -1,9 +1,10 @@
 
-
 /* YOUR TURN start home-styles */
+
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 img {
@@ -20,71 +21,26 @@ body {
   color: var(--ink);
   font-family: var(--font-body);
   line-height: var(--leading);
+  font-size: var(--size-0);
 }
 
 main {
   display: grid;
   gap: var(--space-4);
+  width: 100%;
   max-width: var(--measure);
+  min-width: 0;
   margin: 0 auto;
   padding: var(--space-4);
 }
 
-h1 {
-  color: var(--accent);
-}
-
-p {
-  color: var(--muted);
-}
-
-ul {
-  display: grid;
-  gap: var(--space-3);
-  list-style: none;
-}
-
-li {
-  display: grid;
-  gap: var(--space-2);
-  padding: var(--space-3);
-  border: var(--border-width) solid var(--muted);
-}
-
-a {
-  color: var(--accent);
-}
-
-/* Chapter 3.4. Start with * { margin: 0; padding: 0; } and give every gap back from a variable. */
-/* YOUR TURN end home-styles */
-
-/* YOUR TURN start about-styles */
-
- .article-body {
-  max-width: var(--measure);
-}
-.about-text {
-  max-width: var(--measure);
-}
-
-.about-text p + p {
-  margin-top: var(--space-3);
-}
-.about-text a {
-  color: var(--ink);
-  text-decoration: underline;
-}
-
-
-/* Chapter 3.5. Any new rules for the about page go here. */
-/* YOUR TURN end about-styles */
-
-/* Base typography: use the design system sizes */
-body {
-  font-size: var(--size-0);
+main > * {
+  min-width: 0;
+  max-width: 100%;
 }
 
 h1 {
+  color: var(--accent);
   font-size: var(--size-3);
 }
 
@@ -96,7 +52,75 @@ h3 {
   font-size: var(--size-1);
 }
 
+p {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+ul {
+  display: grid;
+  gap: var(--space-3);
+  list-style: none;
+}
+
+li {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: var(--space-3);
+  border: var(--border-width) solid var(--muted);
+}
+
+a {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+
+/* Chapter 3.4. Start with * { margin: 0; padding: 0; } and give every gap back from a variable. */
+/* YOUR TURN end home-styles */
+
+
+/* YOUR TURN start about-styles */
+
+.article-body,
+.about-text {
+  width: 100%;
+  max-width: var(--measure);
+  min-width: 0;
+}
+
+.about-text p + p {
+  margin-top: var(--space-3);
+}
+
+.about-text a {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+/* Inline code */
 code {
   font-size: var(--size--1);
+  color: var(--accent);
+  font-weight: 700;
+  font-family: Consolas, monospace;
+  overflow-wrap: anywhere;
 }
- 
+
+/* Code blocks */
+pre {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Chapter 3.5. Any new rules for the about page go here. */
+/* YOUR TURN end about-styles */

@@ -36,3 +36,4 @@ The blog index and generateStaticParams() must use the same filtered listPosts()
 ## 03.11 — Write your second article
 
 On day one, I would tell myself to check the exact error message first and understand which command or configuration is causing the problem before changing anything.
+The code styling fix made commands and project names easier to notice on the phone. It improved the first impression by making important technical details stand out.

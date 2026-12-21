@@ -44,8 +44,8 @@
           ]
         },
         "measure_ch": {
-          "min": 62.65,
-          "max": 65.91
+          "min": 58.05,
+          "max": 61.31
         },
         "spacing_share": 1,
         "contrast_failures": []
@@ -85,8 +85,8 @@
           ]
         },
         "measure_ch": {
-          "min": 65.91,
-          "max": 65.91
+          "min": 61.31,
+          "max": 61.31
         },
         "spacing_share": 1,
         "contrast_failures": []
@@ -130,8 +130,8 @@
           ]
         },
         "measure_ch": {
-          "min": 62.65,
-          "max": 62.65
+          "min": 58.05,
+          "max": 58.05
         },
         "spacing_share": 1,
         "contrast_failures": []
@@ -179,8 +179,8 @@
           ]
         },
         "measure_ch": {
-          "min": 65.91,
-          "max": 65.91
+          "min": 61.31,
+          "max": 61.31
         },
         "spacing_share": 1,
         "contrast_failures": []
@@ -230,8 +230,8 @@
           ]
         },
         "measure_ch": {
-          "min": 65.91,
-          "max": 65.91
+          "min": 61.31,
+          "max": 61.31
         },
         "spacing_share": 1,
         "contrast_failures": []
