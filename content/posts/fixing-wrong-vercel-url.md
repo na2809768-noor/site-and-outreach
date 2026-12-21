@@ -1,11 +1,28 @@
-After deploying my Next.js portfolio to Vercel, I noticed that the actual website URL was not showing correctly in the preview.
+After deploying my Next.js portfolio to Vercel, the actual website URL was not showing properly in the preview.
 
- At first, I thought this was normal, but after checking again, I found that my site URL configuration needed fixing.
- ## The problem
-After deploying my Next.js portfolio to Vercel, I noticed that the actual website URL was not showing correctly in the preview. Initially, I thought this was normal, but after checking the Vercel settings, I realized that my site URL configuration needed fixing.
+## The problem
+
 ## What I tried
-I checked the deployed website and reviewed the Vercel project settings to find why the wrong URL was appearing.
+
 ## What worked and why
-Adding the correct production domain and setting the NEXT_PUBLIC_SITE_URL environment variable fixed the URL configuration.
-## What I would do differently, I found that my site URL configuration needed fixing. 
-Next time, I would check the production domain and environment variables before deploying my website. I would also verify the live website URL after deployment.
+
+## What I would do differently
+
+After I deployed my next.js portfolio to vercel i saw that the real website URL did not appear correctly in the preview. At first i believed this was normal for a deployment especially because everything had worked well in local development.. After looking at the live site and reviewing my settings again  i realized that the site URL configuration had to be corrected.
+
+During development my portfolio used localhost:3000 as the base address and that worked as expected on my computer. After pushing the project to vercel i wanted to set up an initial preview for my latest production deployment but the generated preview and site links did not match my requirements. Of pointing to my live Vercel domain, parts of the site metadata and preview links still referenced the local development URL or defaulted to an incomplete address. At first, I assumed Vercel would automatically handle every URL reference on its own, but reviewing the project settings showed that my environment configuration was missing the production URL.
+
+To find out why the wrong site URL was appearing, I first checked the deployed website directly in the browser. Inspected how the preview links were being generated. Next, I opened my Vercel dashboard, went into the deployment and clicked to view the live deployment page. From there, I copied the production URL assigned to my project. After getting the address, I navigated to the Settings tab in my Vercel project and opened the Environment Variables section. I checked the existing variables. Noticed that the application needed a public site URL variable to override the local default. I added NEXT_PUBLIC_SITE_URL as the key and pasted my copied Vercel production URL as its value, making sure it was applied to the production environment.
+
+Adding the production domain and setting the NEXT_PUBLIC_SITE_URL environment variable in Vercel completely fixed the site URL configuration. Because Next.js uses variables prefixed with NEXT_PUBLIC_ on both the server and the browser, defining NEXT_PUBLIC_SITE_URL allowed the application to replace localhost:3000 with the live domain across metadata, links and social previews. Once the variable was saved and the project was redeployed, Vercel rebuilt the application with the updated configuration and the live preview immediately displayed the site URL.
+
+This experience taught me how important it is to double-check environment- settings before launching a project. Time, I will review my production domain and configure all required environment variables in Vercel before triggering the final deployment. I will also make it a habit to verify the live site URL and social preview after deploying to ensure everything works smoothly for visitors.
+After I deployed my Next.js portfolio to Vercel, I saw that the real website URL did not appear correctly in the preview. At first I believed this was normal for a deployment, especially because everything had worked well in local development.. After looking at the live site and reviewing my settings again, I realized that the site URL configuration had to be corrected.
+
+During development, my portfolio used localhost:3000 as the base address and that worked as expected on my computer. After pushing the project to Vercel, I wanted to set up an initial preview for my latest production deployment but the generated preview and site links did not match my requirements. Of pointing to my live Vercel domain, parts of the site metadata and preview links still referenced the local development URL or defaulted to an incomplete address. At first, I assumed Vercel would automatically handle every URL reference on its own, but reviewing the project settings showed that my environment configuration was missing the production URL.
+
+To find out why the wrong site URL was appearing, I first checked the deployed website directly in the browser. Inspected how the preview links were being generated. Next, I opened my Vercel dashboard, went into the deployment and clicked to view the live deployment page. From there, I copied the production URL assigned to my project. After getting the address, I navigated to the Settings tab in my Vercel project and opened the Environment Variables section. I checked the existing variables. Noticed that the application needed a public site URL variable to override the local default. I added NEXT_PUBLIC_SITE_URL as the key and pasted my copied Vercel production URL as its value, making sure it was applied to the production environment.
+
+Adding the production domain and setting the NEXT_PUBLIC_SITE_URL environment variable in Vercel completely fixed the site URL configuration. Because Next.js uses variables prefixed with NEXT_PUBLIC_ on both the server and the browser, defining NEXT_PUBLIC_SITE_URL allowed the application to replace localhost:3000 with the live domain across metadata, links and social previews. Once the variable was saved and the project was redeployed, Vercel rebuilt the application with the updated configuration and the live preview immediately displayed the site URL.
+
+This experience taught me how important it is to double-check environment- settings before launching a project. Time, I will review my production domain and configure all required environment variables in Vercel before triggering the final deployment. I will also make it a habit to verify the live site URL and social preview after deploying to ensure everything works smoothly for visitors. 
