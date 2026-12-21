@@ -4,9 +4,9 @@ For each article, three lines: what it is about, what you cut, what was hard.
 
 ## Article 1: The night a retry loop ate my queue
 
-- About: a payment queue that stopped moving because a retry loop had no wait and no limit.
-- Cut: a paragraph about being tired on call, and two lines of apology to the customer who got 312 receipts.
-- Hard: writing the fix without making it sound like I knew the answer from the start.
+- About: I wrote about fixing the wrong website URL after deploying my Next.js portfolio to Vercel.
+- Cut: I removed repeated details about checking the Vercel dashboard and environment variables.
+- Hard: The hardest part was understanding how NEXT_PUBLIC_SITE_URL works and why the correct environment variable name matters.
 
 ## Article 2: A cursor that forgot where it was
 
