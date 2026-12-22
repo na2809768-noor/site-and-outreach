@@ -25,11 +25,4 @@ Branches: production, dev
   - Googlebot with prefetch: prefetch count increased by 1, robot count unchanged.
 
 - Reflection:
-  Some automated requests can imitate normal browser requests and may still be counted as people. I will be transparent about this limitation and improve visitor tracking in Module 5.
-
-- Filter reasons:
-  - owner: Requests carrying a valid owner session cookie are not counted.
-  - head: HEAD requests are not counted because they do not request a page body.
-  - prefetch: Browser prefetch requests are not counted.
-  - empty-agent: Requests with a missing or empty User-Agent are not counted.
-  - robot: Requests identified as robots by the isbot package are not counted. 
+  Script-running automated visitors that pretend to be normal people can still be counted as people. For example, a monitoring service can use a normal Chrome user-agent and run the page script without any human action. I will use human-action checks in Module 5 to reduce these false counts.
