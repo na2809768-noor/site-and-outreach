@@ -1,17 +1,34 @@
+
 "use client";
 
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { sendView } from "../lib/send-view";
 
-// Sits in the root layout, so a client-side navigation does not reload it.
-// It runs again whenever the path changes, and each new path counts as a new view.
 export default function ViewBeacon() {
   const pathname = usePathname();
 
   useEffect(() => {
     // YOUR TURN start send-when-visible
-    // Chapter 4.5. Send one view for this path, when the page is visible.
+    let lastSentPath: string | null = null;
+
+    function sendIfVisible() {
+      if (
+        document.visibilityState === "visible" &&
+        lastSentPath !== pathname
+      ) {
+        lastSentPath = pathname;
+        sendView(pathname);
+      }
+    }
+
+    sendIfVisible();
+
+    document.addEventListener("visibilitychange", sendIfVisible);
+
+    return () => {
+      document.removeEventListener("visibilitychange", sendIfVisible);
+    };
     // YOUR TURN end send-when-visible
   }, [pathname]);
 
