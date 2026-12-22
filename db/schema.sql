@@ -2,6 +2,14 @@
 -- Run it with: node db/migrate.mjs
 
 -- YOUR TURN start views-table
+create table if not exists views (
+  id bigserial primary key,
+  at timestamptz not null default now(),
+  path text not null,
+  referrer_host text,
+  visitor text not null,
+  device text not null
+);
 -- Chapter 4.4. Make the views table. These five column names are fixed: at, path, referrer_host, visitor, device.
 -- YOUR TURN end views-table
 
