@@ -15,11 +15,13 @@ const PANELS: Record<string, Panel> = {};
 export async function GET(request: NextRequest, { params }: { params: Promise<{ panel: string }> }) {
   const { panel } = await params;
 
-  // YOUR TURN start stats-guard
-  // Chapter 4.10. Check the session. Until you do, the door is shut.
-  const doorShut: boolean = true;
-  if (doorShut) return Response.json({ error: "Log in first." }, { status: 401 });
-  // YOUR TURN end stats-guard
+ // YOUR TURN start stats-guard
+const session = await readSession(request.cookies.get("session")?.value);
+
+if (!session) {
+  return Response.json({ error: "Log in first." }, { status: 401 });
+}
+// YOUR TURN end stats-guard
 
   const run = Object.prototype.hasOwnProperty.call(PANELS, panel) ? PANELS[panel] : undefined;
   if (!run) return Response.json({ error: "No such panel." }, { status: 404 });
