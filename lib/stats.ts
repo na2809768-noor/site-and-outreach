@@ -38,25 +38,59 @@ const inRange = (column: string) => `(${column} at time zone 'UTC')::date betwee
 
 // YOUR TURN start views-per-day
 export async function viewsPerDay(db: Db, range: Range): Promise<DayViews[]> {
-  throw new Error("viewsPerDay is not written yet. Do chapter 4.11.");
+  const result = await db.query(
+    `select at::date::text as day, count(*)::int as views
+     from views
+     where ${inRange("at")}
+     group by at::date
+     order by at::date asc`,
+    [range.from, range.to],
+  );
+  // Days without views are omitted from the results.
+  return result.rows;
 }
 // YOUR TURN end views-per-day
 
 // YOUR TURN start visitors-per-day
 export async function visitorsPerDay(db: Db, range: Range): Promise<DayVisitors[]> {
-  throw new Error("visitorsPerDay is not written yet. Do chapter 4.11.");
+  const result = await db.query(
+    `select at::date::text as day, count(distinct visitor)::int as visitors
+     from views
+     where ${inRange("at")}
+     group by at::date
+     order by at::date asc`,
+    [range.from, range.to],
+  );
+  return result.rows;
 }
 // YOUR TURN end visitors-per-day
 
 // YOUR TURN start top-pages
 export async function topPages(db: Db, range: Range): Promise<PageViews[]> {
-  throw new Error("topPages is not written yet. Do chapter 4.11.");
+  const result = await db.query(
+    `select path, count(*)::int as views
+     from views
+     where ${inRange("at")}
+     group by path
+     order by views desc, path asc
+     limit 10`,
+    [range.from, range.to],
+  );
+  return result.rows;
 }
 // YOUR TURN end top-pages
 
 // YOUR TURN start referrers
 export async function referrers(db: Db, range: Range): Promise<ReferrerViews[]> {
-  throw new Error("referrers is not written yet. Do chapter 4.11.");
+  const result = await db.query(
+    `select coalesce(referrer_host, 'direct') as referrer, count(*)::int as views
+     from views
+     where ${inRange("at")}
+     group by coalesce(referrer_host, 'direct')
+     order by views desc, referrer asc`,
+    [range.from, range.to],
+  );
+  return result.rows;
 }
 // YOUR TURN end referrers
 
