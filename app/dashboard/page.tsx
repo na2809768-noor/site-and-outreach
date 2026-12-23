@@ -55,8 +55,62 @@ if (!session) {
       {/* YOUR TURN end dashboard-traffic-layout */}
 
       {/* YOUR TURN start dashboard-panels */}
-      <p>Panels go here. Chapter 4.11.</p>
-      {/* YOUR TURN end dashboard-panels */}
+<section>
+  <h2>Traffic overview</h2>
+
+  <div className="panel-grid">
+    <TablePanel
+      id="views-per-day"
+      route="views-per-day"
+      question="How many views each day?"
+      range={range}
+     columns={[
+  { key: "day", label: "Day" },
+  { key: "views", label: "Views" },
+]}
+    />
+
+    <TablePanel
+      id="visitors-per-day"
+      route="visitors-per-day"
+      question="How many visitors each day?"
+      range={range}
+     columns={[
+  { key: "day", label: "Day" },
+  { key: "visitors", label: "Visitors" },
+]}
+    />
+
+    <TablePanel
+      id="top-pages"
+      route="top-pages"
+      question="Which pages are most popular?"
+      range={range}
+      columns={[
+  { key: "path", label: "Page" },
+  { key: "views", label: "Views" },
+]}
+    />
+
+    <TablePanel
+      id="referrers"
+      route="referrers"
+      question="Where do visitors come from?"
+      range={range}
+     columns={[
+  { key: "referrer", label: "Referrer" },
+  { key: "views", label: "Views" },
+]}
+    />
+  </div>
+
+  <p>
+    Date range: {range.from} to {range.to}
+  </p>
+  <p>Time zone: UTC</p>
+  <p>Visitors total means visitor-days: one visitor can count once on each day.</p>
+</section>
+{/* YOUR TURN end dashboard-panels */}
     </main>
   );
 }
