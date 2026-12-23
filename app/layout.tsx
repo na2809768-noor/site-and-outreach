@@ -55,11 +55,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </header>
         {children}
         <footer>
-          <p>Live at {siteUrl()}</p>
-          {/* YOUR TURN start privacy-link */}
-          {null}
-          {/* YOUR TURN end privacy-link */}
-        </footer>
+  <p>Live at {siteUrl()}</p>
+  {/* YOUR TURN start privacy-link */}
+  <Link href="/privacy">Privacy</Link>
+  {/* YOUR TURN end privacy-link */}
+</footer>
         <ViewBeacon />
       </body>
     </html>
