@@ -26,3 +26,5 @@ Branches: production, dev
 
 - Reflection:
   Script-running automated visitors that pretend to be normal people can still be counted as people. For example, a monitoring service can use a normal Chrome user-agent and run the page script without any human action. I will use human-action checks in Module 5 to reduce these false counts.
+
+  Someone could still guess a weak owner secret by trying many combinations. I would add rate limiting to slow down repeated failed login attempts. 
