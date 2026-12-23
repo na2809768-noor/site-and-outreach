@@ -9,7 +9,12 @@ type Panel = (db: Db, range: Range) => Promise<unknown>;
 // YOUR TURN start stats-routes
 // Chapters 4.11, 5.9, 6.7 and 6.8. Add one line for each panel as you write its query:
 // views-per-day, visitors-per-day, top-pages, referrers, proposals, blog-reads, clicks, funnel, filtered-share.
-const PANELS: Record<string, Panel> = {};
+const PANELS: Record<string, Panel> = {
+  "views-per-day": stats.viewsPerDay,
+  "visitors-per-day": stats.visitorsPerDay,
+  "top-pages": stats.topPages,
+  referrers: stats.referrers,
+};
 // YOUR TURN end stats-routes
 
 export async function GET(request: NextRequest, { params }: { params: Promise<{ panel: string }> }) {
