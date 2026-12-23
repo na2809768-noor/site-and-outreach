@@ -11,7 +11,9 @@ export default function Privacy() {
         {/* YOUR TURN start privacy-copy */}
 
         <h2>What I store</h2>
-
+<p>
+  id: A unique identifier automatically assigned to each page view.
+</p>
         <p>
           at: The date and time when a page view is recorded.
         </p>
