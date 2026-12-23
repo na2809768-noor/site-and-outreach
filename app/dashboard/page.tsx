@@ -23,8 +23,14 @@ export const metadata = { title: "Dashboard", robots: { index: false, follow: fa
 
 export default async function Dashboard() {
   // YOUR TURN start dashboard-guard
-  // Chapter 4.10. Without a valid session, go to /login. Until you do, everyone is sent there.
+  const cookieStore = await cookies();
+const session = await readSession(cookieStore.get("session")?.value);
+
+if (!session) {
   redirect("/login");
+}
+  // Chapter 4.10. Without a valid session, go to /login. Until you do, everyone is sent there.
+  
   // YOUR TURN end dashboard-guard
 
   const range = defaultRange();
