@@ -106,10 +106,31 @@ export async function sectionsByRecipient(db: Db): Promise<Map<number, string[]>
 
 // YOUR TURN start proposal-status
 export async function proposalStatus(db: Db, range: Range): Promise<ProposalRow[]> {
-  throw new Error("proposalStatus is not written yet. Do chapter 5.9.");
+  const result = await db.query(
+    `select r.id as recipient_id,
+            r.name,
+            p.title as proposal,
+            r.created_at as link_made,
+            count(v.id)::int as fetched,
+            min(v.opened_at) as first_open,
+            count(v.opened_at)::int as open_count,
+            coalesce(sum(v.visible_seconds), 0)::int as visible_seconds
+       from recipients r
+       join proposals p on p.id = r.proposal_id
+       left join proposal_visits v on v.recipient_id = r.id
+      group by r.id, p.id
+      order by r.created_at asc, r.id asc`,
+    [],
+  );
+
+  const sections = await sectionsByRecipient(db);
+
+  return result.rows.map((row) => ({
+    ...row,
+    sections: sections.get(Number(row.recipient_id)) ?? [],
+  }));
 }
 // YOUR TURN end proposal-status
-
 // YOUR TURN start share
 export function share(part: number, base: number): Share {
   throw new Error("share is not written yet. Do chapter 6.7.");
