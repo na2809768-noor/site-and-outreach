@@ -42,10 +42,12 @@ if (!session) {
       <h1>Dashboard</h1>
       <LogoutButton />
 
-      {/* YOUR TURN start dashboard-outreach-layout */}
-      {null}
+            {/* YOUR TURN start dashboard-outreach-layout */}
+      <section>
+        <h2>Outreach</h2>
+        <ProposalsPanel range={range} />
+      </section>
       {/* YOUR TURN end dashboard-outreach-layout */}
-
       {/* YOUR TURN start reachout-form */}
       {null}
       {/* YOUR TURN end reachout-form */}

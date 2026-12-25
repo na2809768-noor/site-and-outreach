@@ -74,7 +74,29 @@ export default function Privacy() {
           View records are kept for 12 months.
           I manually run db/prune.sql to delete older records.
         </p>
+        <h2>Proposals and recipients</h2>
 
+        <p>
+          proposals: I store the title and slug of each proposal I write.
+        </p>
+
+        <p>
+          recipients: I store the recipient&apos;s name, a random link token
+          and the date the proposal link was created.
+        </p>
+
+        <p>
+          proposal_visits: I store when a proposal link was fetched and
+          opened, how many seconds it was visible and which sections were seen.
+          These records are connected to the recipient&apos;s link.
+        </p>
+
+        <p>
+          Proposal and recipient records stay until I delete them manually.
+          Proposal visit records are also kept until manual deletion.
+          From chapter 6.9 onward, visits older than 12 months are deleted
+          using db/prune.sql.
+        </p>
         {/* YOUR TURN end privacy-copy */}
       </PrivacyStored>
     </main>
