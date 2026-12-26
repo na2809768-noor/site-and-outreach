@@ -2,11 +2,14 @@
 // They live in code, not in the database, so a redirect still works when the database is down.
 // These two are examples. Add your own in chapter 6.3.
 export const links: Record<string, string> = {
-  "example-project": "https://example.com/example-project",
-  "example-article": "https://example.com/example-article",
+  "travel-tour": "https://travel-tour-delta.vercel.app",
+  "portfolio": "https://site-and-outreach-ebon.vercel.app",
 };
 
-// The target for a slug, or undefined. Only your own entries count: never read a target from the request.
 export function findLink(slug: string): string | undefined {
-  return Object.prototype.hasOwnProperty.call(links, slug) ? links[slug] : undefined;
+  return Object.prototype.hasOwnProperty.call(links, slug)
+    ? links[slug]
+    : undefined;
 }
+
+

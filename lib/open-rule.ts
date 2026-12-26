@@ -9,7 +9,12 @@ export type OpenSignals = {
 
 // YOUR TURN start is-opened
 export function isOpened(signals: OpenSignals): boolean {
-  throw new Error("isOpened is not written yet. Do chapter 5.6.");
+  return (
+    signals.jsRan &&
+    signals.visibleSeconds >= 3 &&
+    signals.actions >= 1 &&
+    !signals.owner
+  );
 }
 // YOUR TURN end is-opened
 
@@ -19,6 +24,6 @@ export type SectionTime = {
 
 // YOUR TURN start is-seen
 export function isSeen(section: SectionTime): boolean {
-  throw new Error("isSeen is not written yet. Do chapter 5.8.");
-}
+  return section.secondsHalfOnScreen >= SEEN_SECONDS;
+} 
 // YOUR TURN end is-seen

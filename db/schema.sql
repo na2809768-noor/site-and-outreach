@@ -30,16 +30,49 @@ create table if not exists sessions (
 
 -- YOUR TURN start proposals-recipients
 -- Chapter 5.4. Make the proposals and recipients tables.
--- YOUR TURN end proposals-recipients
 
+create table if not exists proposals (
+  id bigserial primary key,
+  slug text not null unique,
+  title text not null
+);
+
+create table if not exists recipients (
+  id bigserial primary key,
+  proposal_id bigint not null references proposals(id),
+  name text not null,
+  token text not null unique,
+  created_at timestamptz not null default now()
+);
+
+-- YOUR TURN end proposals-recipients
 -- YOUR TURN start proposal-visits
--- Chapter 5.6. Make the proposal_visits table.
+create table if not exists proposal_visits (
+  id bigserial primary key,
+  recipient_id bigint not null references recipients(id),
+  visit_key text not null unique,
+  fetched_at timestamptz not null default now(),
+  opened_at timestamptz,
+  visible_seconds integer not null default 0,
+  sections_seen text[] not null default '{}'::text[]
+);
 -- YOUR TURN end proposal-visits
 
 -- YOUR TURN start clicks-table
--- Chapter 6.3. Make the clicks table. Tracked link targets live in links.ts, not here.
+create table if not exists clicks (
+  id bigserial primary key,
+  at timestamptz not null default now(),
+  slug text not null,
+  recipient_id bigint references recipients(id)
+);
 -- YOUR TURN end clicks-table
 
 -- YOUR TURN start reachouts-table
--- Chapter 6.4. Make the reachouts table.
--- YOUR TURN end reachouts-table
+create table if not exists reachouts (
+  id bigserial primary key,
+  sent_at timestamptz not null default now(),
+  recipient_id bigint not null references recipients(id),
+  channel text not null,
+  note text not null
+);
+-- YOUR TURN end reachouts-table 
