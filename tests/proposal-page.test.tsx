@@ -30,8 +30,8 @@ beforeEach(async () => {
 
 const render = async (token = TOKEN) =>
   renderToStaticMarkup(await ProposalPage({ params: Promise.resolve({ token }) }));
-const visits = async () => (await db.query("select * from proposal_visits")).rows;
-
+const visits = async (): Promise<any[]> =>
+  (await db.query("select * from proposal_visits")).rows as any[];
 describe("the proposal page (chapter 5.4)", () => {
   it("shows a 404 for an unknown token", async () => {
     await expect(render("tok-not-made-by-me-000"), why("5.4", "an unknown token must call notFound()")).rejects.toMatchObject({

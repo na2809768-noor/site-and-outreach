@@ -27,7 +27,7 @@ import { sessionCookie } from "../../../lib/session-cookie";
   } catch {
     return Response.json({ error: "Unauthorized" }, { status: 401 });
   } 
-  }
+  } 
     // Chapter 4.10. Check the secret, create the session, set the cookie.
 
 // YOUR TURN end login-handler

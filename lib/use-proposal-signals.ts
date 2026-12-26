@@ -4,8 +4,8 @@ import { isOpened, isSeen } from "./open-rule";
 
 // YOUR TURN start thresholds
 // Chapter 5.8. Pick a heartbeat interval from 15 to 30 seconds and a cap from 10 to 60 minutes.
-export const HEARTBEAT_SECONDS: number = 0;
-export const CAP_MINUTES: number = 0;
+export const HEARTBEAT_SECONDS: number = 20;
+export const CAP_MINUTES: number = 30;
 // YOUR TURN end thresholds
 
 export type OpenedEvent = { visit_key: string; kind: "opened"; jsRan: true; visibleSeconds: number; actions: number };

@@ -2,6 +2,8 @@
 
 // YOUR TURN start new-token
 export function newToken(): string {
-  throw new Error("newToken is not written yet. Do chapter 5.4.");
+  const bytes = crypto.getRandomValues(new Uint8Array(16));
+
+  return Buffer.from(bytes).toString("base64url");
 }
 // YOUR TURN end new-token
