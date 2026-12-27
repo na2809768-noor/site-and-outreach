@@ -3,7 +3,8 @@ import type { CSSProperties } from "react";
 // YOUR TURN start chart-scale
 // Chapter 6.7. Map a value to a length. Zero must map to the baseline: 0.
 export function scale(value: number, max: number, length: number): number {
-  throw new Error("scale is not written yet. Do chapter 6.7.");
+  if (max <= 0) return 0;
+  return (value / max) * length;
 }
 // YOUR TURN end chart-scale
 
