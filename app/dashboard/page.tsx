@@ -49,8 +49,34 @@ if (!session) {
       </section>
       {/* YOUR TURN end dashboard-outreach-layout */}
       {/* YOUR TURN start reachout-form */}
-      {null}
-      {/* YOUR TURN end reachout-form */}
+<section>
+  <h2>Log a reach-out</h2>
+
+  <ReachoutForm
+    recipients={recipients}
+    linkSlugs={Object.keys(links)}
+    baseUrl={siteUrl()}
+  />
+
+  <p>Note: what I said, in five words.</p>
+
+  <h3>Recent reach-outs</h3>
+
+  {recent.length === 0 ? (
+    <p>No reach-outs logged yet.</p>
+  ) : (
+    <div className="panel-grid">
+      {recent.map((item) => (
+        <article className="panel" key={item.id}>
+          <p>{item.name}</p>
+          <p>{item.channel}</p>
+          <p>{new Date(item.sent_at).toLocaleString()}</p>
+        </article>
+      ))}
+    </div>
+  )}
+</section>
+{/* YOUR TURN end reachout-form */} 
 
       {/* YOUR TURN start dashboard-traffic-layout */}
       {null}

@@ -8,7 +8,56 @@ export type Validation = { ok: true; value: ReachoutValue } | { ok: false; error
 
 // YOUR TURN start reachout-validate
 export async function validateReachout(db: Db, input: ReachoutInput): Promise<Validation> {
-  throw new Error("validateReachout is not written yet. Do chapter 6.4.");
+  if (
+    typeof input.recipientId !== "number" ||
+    !Number.isSafeInteger(input.recipientId) ||
+    input.recipientId <= 0
+  ) {
+    return { ok: false, error: "Please select a valid recipient." };
+  }
+
+  const recipient = await db.query(
+    "select id from recipients where id = $1",
+    [input.recipientId],
+  );
+
+  if (recipient.rows.length === 0) {
+    return { ok: false, error: "The selected recipient does not exist." };
+  }
+
+  if (
+    typeof input.channel !== "string" ||
+    !(CHANNELS as readonly string[]).includes(input.channel)
+  ) {
+    return {
+      ok: false,
+      error: "Channel must be linkedin, email, whatsapp or other.",
+    };
+  }
+
+  const note = input.note === "" || input.note === undefined
+    ? null
+    : input.note;
+
+  if (note !== null && typeof note !== "string") {
+    return { ok: false, error: "Note must be text." };
+  }
+
+  if (typeof note === "string" && note.length > NOTE_MAX_CHARACTERS) {
+    return {
+      ok: false,
+      error: `Note must be ${NOTE_MAX_CHARACTERS} characters or fewer.`,
+    };
+  }
+
+  return {
+    ok: true,
+    value: {
+      recipientId: input.recipientId,
+      channel: input.channel as Channel,
+      note,
+    },
+  };
 }
 // YOUR TURN end reachout-validate
 

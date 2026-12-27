@@ -73,6 +73,6 @@ create table if not exists reachouts (
   sent_at timestamptz not null default now(),
   recipient_id bigint not null references recipients(id),
   channel text not null,
-  note text not null
+  note text
 );
 -- YOUR TURN end reachouts-table 
