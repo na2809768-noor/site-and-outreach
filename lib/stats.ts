@@ -152,10 +152,22 @@ export function share(part: number, base: number): Share {
 // YOUR TURN end share
 
 // YOUR TURN start blog-reads
+
 export async function blogReads(db: Db, range: Range): Promise<PageViews[]> {
-  throw new Error("blogReads is not written yet. Do chapter 6.7.");
+  const result = await db.query(
+    `select path, count(*)::int as views
+     from views
+     where ${inRange("at")}
+       and path like '/blog/%'
+     group by path
+     order by views desc, path asc`,
+    [range.from, range.to],
+  );
+
+  return result.rows;
 }
 // YOUR TURN end blog-reads
+
 
 // YOUR TURN start stats-clicks
 export async function clicks(db: Db, range: Range): Promise<ClickRow[]> {

@@ -13,8 +13,9 @@ const PANELS: Record<string, Panel> = {
   "views-per-day": stats.viewsPerDay,
   "visitors-per-day": stats.visitorsPerDay,
   "top-pages": stats.topPages,
-  referrers: stats.referrers,
+    referrers: stats.referrers,
   proposals: stats.proposalStatus,
+  "blog-reads": stats.blogReads,
 };
 // YOUR TURN end stats-routes
 
