@@ -133,7 +133,21 @@ export async function proposalStatus(db: Db, range: Range): Promise<ProposalRow[
 // YOUR TURN end proposal-status
 // YOUR TURN start share
 export function share(part: number, base: number): Share {
-  throw new Error("share is not written yet. Do chapter 6.7.");
+  if (base < SHARE_MIN_BASE) {
+    return {
+      part,
+      base,
+      percent: null,
+      label: TOO_FEW_LABEL,
+    };
+  }
+
+  return {
+    part,
+    base,
+    percent: Math.round((100 * part) / base),
+    label: null,
+  };
 }
 // YOUR TURN end share
 
