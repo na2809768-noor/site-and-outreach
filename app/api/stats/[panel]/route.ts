@@ -16,6 +16,9 @@ const PANELS: Record<string, Panel> = {
     referrers: stats.referrers,
   proposals: stats.proposalStatus,
   "blog-reads": stats.blogReads,
+    clicks: stats.clicks,
+  funnel: stats.funnel,
+  "filtered-share": stats.filteredShare,
 };
 // YOUR TURN end stats-routes
 

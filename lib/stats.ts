@@ -170,18 +170,31 @@ export async function blogReads(db: Db, range: Range): Promise<PageViews[]> {
 
 
 // YOUR TURN start stats-clicks
+
 export async function clicks(db: Db, range: Range): Promise<ClickRow[]> {
-  throw new Error("clicks is not written yet. Do chapter 6.8.");
+  const result = await db.query(
+    `select slug,
+            (count(*) filter (where recipient_id is not null))::int as with_recipient,
+            (count(*) filter (where recipient_id is null))::int as public_clicks
+       from clicks
+      where ${inRange("at")}
+      group by slug
+      order by slug asc`,
+    [range.from, range.to],
+  );
+
+  return result.rows;
 }
 // YOUR TURN end stats-clicks
 
+
 // The funnel, per reach-out: sent (the row), opened and clicked. The pre-wired query below joins each
 // reach-out to that recipient's visits and clicks. The two conditions decide what counts.
-// YOUR TURN start stats-funnel
-// Chapter 6.8. These two conditions ignore the time the reach-out was sent. Fix them.
-const OPENED_AFTER_SENT = "v.opened_at is not null";
-const CLICKED_AFTER_SENT = "true";
+// YOUR TURN starts stats-funnel
+const OPENED_AFTER_SENT = "v.opened_at >= ro.sent_at";
+const CLICKED_AFTER_SENT = "c.at >= ro.sent_at";
 // YOUR TURN end stats-funnel
+
 
 export async function funnel(db: Db, range: Range): Promise<Funnel> {
   const result = await db.query(
@@ -208,6 +221,23 @@ export async function funnel(db: Db, range: Range): Promise<Funnel> {
 
 // YOUR TURN start stats-filtered
 export async function filteredShare(db: Db, range: Range): Promise<Filtered> {
-  throw new Error("filteredShare is not written yet. Do chapter 6.8.");
+  const result = await db.query(
+    `select
+       (select count(*)::int from dropped
+        where ${inRange("at")}) as dropped,
+       (select count(*)::int from views
+        where ${inRange("at")}) as views`,
+    [range.from, range.to],
+  );
+
+  const { dropped, views } = result.rows[0];
+  const base = dropped + views;
+
+  return {
+    dropped,
+    views,
+    base,
+    share: share(dropped, base),
+  };
 }
 // YOUR TURN end stats-filtered

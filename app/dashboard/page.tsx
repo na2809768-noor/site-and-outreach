@@ -5,6 +5,9 @@ import {
   BarsPanel,
   ProposalsPanel,
   TrafficPanel,
+    ClicksPanel,
+  FilteredTile,
+  FunnelPanel,
 } from "../../components/Panels";
 import LogoutButton from "../../components/LogoutButton";
 import ReachoutForm from "../../components/ReachoutForm";
@@ -44,14 +47,17 @@ export default async function Dashboard() {
       <h1>Dashboard</h1>
 
       <LogoutButton />
-
       {/* YOUR TURN start dashboard-outreach-layout */}
       <section>
         <h2>Outreach</h2>
-        <ProposalsPanel range={range} />
+        <div className="panel-grid">
+          <FilteredTile range={range} />
+          <ProposalsPanel range={range} />
+          <ClicksPanel range={range} />
+          <FunnelPanel range={range} />
+        </div>
       </section>
       {/* YOUR TURN end dashboard-outreach-layout */}
-
       {/* YOUR TURN start reachout-form */}
       <section>
         <h2>Log a reach-out</h2>

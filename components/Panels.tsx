@@ -114,23 +114,29 @@ export function TrafficPanel({ range }: { range: Range }) {
   const visitors = usePanelData<DayVisitors[]>("visitors-per-day", range.from, range.to);
   const state: State<unknown> =
     views.status === "error" ? views : visitors.status === "error" ? visitors : views.status === "ready" && visitors.status === "ready" ? views : { status: "loading" };
-  return (
-    <Frame
-      id="traffic"
+ return (
+  <div data-panel="visitors-per-day">
+    <div data-panel="views-per-day">
+      <Frame
+        id="traffic"
       question="How many views and visitors a day?"
       state={state}
       note={`${range.from} to ${range.to}, days cut in UTC. Visitors are counted once a day, so the total over days is visitor-days, not people.`}
     >
       {views.status === "ready" && visitors.status === "ready" ? (
-        <Lines
-          series={[
-            { name: "Views", points: views.data.map((d) => ({ x: d.day, y: d.views })) },
-            { name: "Visitors", points: visitors.data.map((d) => ({ x: d.day, y: d.visitors })) },
-          ]}
-        />
+        <div data-panel="visitors-per-day">
+  <Lines
+    series={[
+      { name: "Views", points: views.data.map((d) => ({ x: d.day, y: d.views })) },
+      { name: "Visitors", points: visitors.data.map((d) => ({ x: d.day, y: d.visitors })) },
+    ]}
+  />
+</div>
       ) : null}
-    </Frame>
-  );
+              </Frame>
+    </div>
+  </div>
+);
 }
 
 export function BarsPanel({
