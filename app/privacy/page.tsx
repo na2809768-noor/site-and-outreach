@@ -88,10 +88,7 @@ export default function Privacy() {
         </p>
 
         <p>
-          I keep records in all eight tables — views, dropped, sessions,
-          proposals, recipients, proposal_visits, clicks and reachouts —
-          for up to 12 months. I manually run db/prune.sql to delete
-          records older than 12 months.
+         I keep analytics and outreach records in views, dropped, proposal_visits, clicks and reachouts for up to 12 months. I manually run db/prune.sql to delete records older than 12 months. Expired owner login sessions are also deleted. Proposal and recipient records are not currently deleted by this cleanup script.
         </p>
         {/* YOUR TURN end privacy-copy */}
       </PrivacyStored>
