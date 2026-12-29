@@ -21,3 +21,5 @@ Retention run (chapter 6.9): 2026-12-28 — views: 0, dropped: 0, proposal_visit
 - Misspelled `Sec-Purpse: prefetch`: 8 clicks (one false click recorded).
 - Correct `Sec-Purpose: prefetch`: 8 clicks (no extra click).
 - A test visit must copy the header name exactly because a misspelled header is ignored and the prefetch can be counted as a real click.
+
+The real browser row was the hardest to defend because its visit had to be distinguished from the robot preview. I would test more timing variations between the browser opening the proposal and the robot fetching it to make sure the correct visit is marked as opened.
