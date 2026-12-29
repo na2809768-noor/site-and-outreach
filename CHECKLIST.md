@@ -15,3 +15,9 @@ This mirrors the rubric. Tick a line only when you can point at the file, page o
 - [ ] R11 No secret in the history
 
 Retention run (chapter 6.9): 2026-12-28 — views: 0, dropped: 0, proposal_visits: 0, clicks: 0, reachouts: 0, sessions: 0.
+ 
+ Typo test (chapter 6.9):
+- Before typo: 7 clicks.
+- Misspelled `Sec-Purpse: prefetch`: 8 clicks (one false click recorded).
+- Correct `Sec-Purpose: prefetch`: 8 clicks (no extra click).
+- A test visit must copy the header name exactly because a misspelled header is ignored and the prefetch can be counted as a real click.
