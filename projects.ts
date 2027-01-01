@@ -14,7 +14,7 @@ export const projects: Project[] = [
     what: "A real estate web application where users can browse properties, create accounts, and manage their own listings.",
     why: "I built this project to learn how to develop a complete full-stack application using the MERN stack.",
     result: "Implemented user authentication, property listing management, search and filtering, and image uploads using Cloudinary.",
-    link: "https://aman-estate.vercel.app/",
+    link: "https://aman-estate-web.vercel.app/",
     noLinkReason: null,
   },
   {

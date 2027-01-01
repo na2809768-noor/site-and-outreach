@@ -11,5 +11,3 @@ export function findLink(slug: string): string | undefined {
     ? links[slug]
     : undefined;
 }
-
-
