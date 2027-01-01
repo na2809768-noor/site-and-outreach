@@ -172,12 +172,19 @@ export async function lighthouseScore(url, chromePath) {
   const [{ default: lighthouse }, chromeLauncher] = await Promise.all([import("lighthouse"), import("chrome-launcher")]);
   const chrome = await chromeLauncher.launch({
     chromePath: chromePath || undefined,
-    chromeFlags: ["--headless=new", "--no-sandbox", "--disable-gpu"],
+    chromeFlags: [
+  "--headless=new",
+  "--no-sandbox",
+  "--disable-gpu",
+  "--disable-dev-shm-usage",
+  "--disable-application-cache",
+],
   });
   try {
     const result = await lighthouse(url, {
-      port: chrome.port,
-      output: "json",
+  port: chrome.port,
+  disableStorageReset: true,
+  output: "json",
       logLevel: "silent",
       onlyCategories: ["accessibility"],
       formFactor: "desktop",

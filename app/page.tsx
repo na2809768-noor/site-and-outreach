@@ -27,9 +27,9 @@ export default function Home() {
     <li key={p.title}>
       <h3>{p.title}</h3>
 
-      <p><strong>What:</strong> {p.what}</p>
-      <p><strong>Why:</strong> {p.why}</p>
-      <p><strong>Result:</strong> {p.result}</p>
+      <p>{p.what}</p>
+      <p> {p.why}</p>
+      <p> {p.result}</p>
 
       {p.link ? (
         <a href={p.link} target="_blank" rel="noreferrer">

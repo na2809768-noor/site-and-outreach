@@ -9,20 +9,18 @@
       "375": {
         "sizes": [
           18,
-          24,
-          32
+          24
         ],
         "ratio": {
           "best": 1.333,
           "largest_gap": 0,
           "ratios": [
-            1.333,
             1.333
           ]
         },
         "measure_ch": {
-          "min": 28.07,
-          "max": 31.32
+          "min": 31.13,
+          "max": 34.39
         },
         "spacing_share": 1,
         "contrast_failures": []
@@ -31,14 +29,12 @@
         "sizes": [
           18,
           24,
-          32,
-          42.67
+          32
         ],
         "ratio": {
           "best": 1.333,
           "largest_gap": 0,
           "ratios": [
-            1.333,
             1.333,
             1.333
           ]
@@ -56,18 +52,18 @@
       "375": {
         "sizes": [
           18,
-          32
+          24
         ],
         "ratio": {
-          "best": 1.778,
+          "best": 1.333,
           "largest_gap": 0,
           "ratios": [
-            1.778
+            1.333
           ]
         },
         "measure_ch": {
-          "min": 31.32,
-          "max": 31.32
+          "min": 34.39,
+          "max": 34.39
         },
         "spacing_share": 1,
         "contrast_failures": []
@@ -75,13 +71,13 @@
       "1280": {
         "sizes": [
           18,
-          42.67
+          32
         ],
         "ratio": {
-          "best": 2.371,
+          "best": 1.778,
           "largest_gap": 0,
           "ratios": [
-            2.371
+            1.778
           ]
         },
         "measure_ch": {
@@ -97,6 +93,25 @@
       "375": {
         "sizes": [
           18,
+          24
+        ],
+        "ratio": {
+          "best": 1.333,
+          "largest_gap": 0,
+          "ratios": [
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 31.13,
+          "max": 31.13
+        },
+        "spacing_share": 1,
+        "contrast_failures": []
+      },
+      "1280": {
+        "sizes": [
+          18,
           24,
           32
         ],
@@ -105,27 +120,6 @@
           "largest_gap": 0,
           "ratios": [
             1.333,
-            1.333
-          ]
-        },
-        "measure_ch": {
-          "min": 28.07,
-          "max": 28.07
-        },
-        "spacing_share": 1,
-        "contrast_failures": []
-      },
-      "1280": {
-        "sizes": [
-          18,
-          32,
-          42.67
-        ],
-        "ratio": {
-          "best": 1.54,
-          "largest_gap": 0.238,
-          "ratios": [
-            1.778,
             1.333
           ]
         },
@@ -143,6 +137,27 @@
         "sizes": [
           13.5,
           18,
+          24
+        ],
+        "ratio": {
+          "best": 1.333,
+          "largest_gap": 0,
+          "ratios": [
+            1.333,
+            1.333
+          ]
+        },
+        "measure_ch": {
+          "min": 34.39,
+          "max": 34.39
+        },
+        "spacing_share": 1,
+        "contrast_failures": []
+      },
+      "1280": {
+        "sizes": [
+          13.5,
+          18,
           24,
           32
         ],
@@ -152,29 +167,6 @@
           "ratios": [
             1.333,
             1.333,
-            1.333
-          ]
-        },
-        "measure_ch": {
-          "min": 31.32,
-          "max": 31.32
-        },
-        "spacing_share": 1,
-        "contrast_failures": []
-      },
-      "1280": {
-        "sizes": [
-          13.5,
-          18,
-          32,
-          42.67
-        ],
-        "ratio": {
-          "best": 1.468,
-          "largest_gap": 0.31,
-          "ratios": [
-            1.333,
-            1.778,
             1.333
           ]
         },
@@ -192,21 +184,19 @@
         "sizes": [
           13.5,
           18,
-          24,
-          32
+          24
         ],
         "ratio": {
           "best": 1.333,
           "largest_gap": 0,
           "ratios": [
             1.333,
-            1.333,
             1.333
           ]
         },
         "measure_ch": {
-          "min": 31.32,
-          "max": 31.32
+          "min": 34.39,
+          "max": 34.39
         },
         "spacing_share": 1,
         "contrast_failures": []
@@ -216,14 +206,12 @@
           13.5,
           18,
           24,
-          32,
-          42.67
+          32
         ],
         "ratio": {
           "best": 1.333,
           "largest_gap": 0,
           "ratios": [
-            1.333,
             1.333,
             1.333,
             1.333
