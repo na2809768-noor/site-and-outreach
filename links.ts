@@ -4,6 +4,7 @@
 export const links: Record<string, string> = {
   "travel-tour": "https://travel-tour-delta.vercel.app",
   "portfolio": "https://site-and-outreach-ebon.vercel.app",
+  "example-project": "https://travel-tour-delta.vercel.app",
 };
 
 export function findLink(slug: string): string | undefined {
