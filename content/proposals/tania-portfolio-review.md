@@ -4,7 +4,7 @@ title: A Portfolio Review Request for Tania Ashraf
 
 ## Ask
 
-I would appreciate 9 minutes of your time to review my portfolio website. I would value your feedback on its design, content and overall my  presentation so I can improve it before submitting.
+I would appreciate 15 minutes of your time to review my portfolio website. I would value your feedback on its design, content and overall my  presentation so I can improve it before submitting.
 
 ## Reason
 
@@ -18,4 +18,4 @@ Live website: https://site-and-outreach-ebon.vercel.app/
 
 ## Trade-offs
 
-This request is only for feedback on my portfolio website. It does not include a detailed code review or suggestions for a complete redesign. I would only need 9 minutes of your time.
+This request is only for feedback on my portfolio website. It does not include a detailed code review or suggestions for a complete redesign. I would only need 15 minutes of your time.
