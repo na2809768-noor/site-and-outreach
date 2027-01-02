@@ -61,11 +61,14 @@ npm.cmd run design-check
 The command successfully measured my website pages and generated the `design-report.json` file. Moving the browser and temporary file locations to the E: drive solved the storage problem because Playwright no longer needed to use the nearly full C: drive for those files. 
 ## What I would do differently
 
-This experience taught me that checking available storage space is important before installing tools and their required browsers. Earlier, I focused on running the Playwright installation command, but I did not check where Playwright was trying to save its browser files. This was the main reason I faced the storage problem.
-
 Next time, before installing Playwright or another development tool, I will check the available space on my drives. I will also check the default installation location of the tool instead of assuming that it will automatically use the same drive as my project.
 
 Another thing I learned is to read terminal error messages carefully. The `ENOSPC` error clearly indicated a storage problem. Instead of repeatedly running the same command, I should investigate the error first and then choose the correct solution. 
 **Note about environment variables**
 
 The environment variables TEMP, TMP, and PLAYWRIGHT_BROWSERS_PATH were set only for the current PowerShell session. When I opened a new terminal, I needed to set them again before running Playwright commands.
+## Verification
+
+After moving the browser and temporary installation files to the E: drive, I confirmed that Chromium was installed successfully. The `npm.cmd run design-check` command also completed and generated `design-report.json`.
+
+This confirmed that the storage issue was resolved and I could continue checking my website pages.
