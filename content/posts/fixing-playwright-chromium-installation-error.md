@@ -1,8 +1,9 @@
 ---
 title: "Fixing Playwright Chromium Installation Error Caused by Low Disk Space"
-date: "2026-12-20"
+date: "2026-12-22"
 draft: false
 ---
+ 
  ## The problem
 
 On December 20, 2026, my Playwright design check failed in the site-and-outreach project. Playwright required Chromium to open the website and test its pages. However, my project was saved on the E: drive, but Playwright was trying to install Chromium in its default location on the C: drive. My C: drive had very little free space, so the browser installation failed. The terminal showed an `ENOSPC: no space left on device` error. I tried installing Chromium again, but the same problem happened.
@@ -66,4 +67,3 @@ Next time, before installing Playwright or another development tool, I will chec
 
 Another thing I learned is to read terminal error messages carefully. The `ENOSPC` error clearly indicated a storage problem. Instead of repeatedly running the same command, I should investigate the error first and then choose the correct solution. 
 **Note:** The environment variables `TEMP`, `TMP`, and `PLAYWRIGHT_BROWSERS_PATH` were set only for the current PowerShell session. When I opened a new terminal, I needed to set them again before running Playwright commands.
-
