@@ -23,6 +23,5 @@ For each article, three lines: what it is about, what you cut, what was hard.
 
 About: How I fixed PowerShell blocking npm commands by using `npm.cmd`.
 
-Cut: Repeated explanation about npm being installed and the project setup not being broken.
-
-Hard: Explaining why `npm.cmd` worked without changing the PowerShell execution policy.
+- Cut: Repeated explanations of the PowerShell execution policy.
+- Hard: Explaining why npm.cmd works without changing the execution policy.
