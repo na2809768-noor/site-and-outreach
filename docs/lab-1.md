@@ -37,3 +37,11 @@ The blog index and generateStaticParams() must use the same filtered listPosts()
 
 On day one, I would tell myself to check the exact error message first and understand which command or configuration is causing the problem before changing anything.
 The code styling fix made commands and project names easier to notice on the phone. It improved the first impression by making important technical details stand out.
+## 03.10 — Write your first article
+
+I wrote about fixing a Playwright Chromium installation error caused by low disk space on the C: drive.
+
+I cut repeated explanations about the installation problem and environment variables because they did not add new information.
+
+The hardest part was explaining why changing both the temporary folder and Playwright browser location solved the problem.
+
