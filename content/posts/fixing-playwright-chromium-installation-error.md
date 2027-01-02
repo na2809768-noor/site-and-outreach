@@ -70,3 +70,6 @@ The environment variables TEMP, TMP, and PLAYWRIGHT_BROWSERS_PATH were set only 
 
 
 Moving Playwright's browser storage to another drive helps avoid running out of space on the system drive.
+
+
+After changing the browser storage location, I installed Chromium using the updated Playwright configuration.

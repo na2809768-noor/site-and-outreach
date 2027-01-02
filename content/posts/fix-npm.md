@@ -60,3 +60,6 @@ This confirmed that using `npm.cmd` resolved the PowerShell execution issue with
 If I encounter the same problem in another project, I will try the `.cmd` version of the npm command before considering changes to PowerShell settings.
 
 The npm.cmd workaround avoids changing PowerShell's execution policy because it runs the Windows command shim directly.
+
+
+I verified the workaround by running the project commands through npm.cmd.
