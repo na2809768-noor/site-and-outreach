@@ -67,3 +67,6 @@ Another thing I learned is to read terminal error messages carefully. The `ENOSP
 **Note about environment variables**
 
 The environment variables TEMP, TMP, and PLAYWRIGHT_BROWSERS_PATH were set only for the current PowerShell session. When I opened a new terminal, I needed to set them again before running Playwright commands.
+
+
+Moving Playwright's browser storage to another drive helps avoid running out of space on the system drive.
