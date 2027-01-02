@@ -4,19 +4,40 @@ date: "2026-12-21"
 draft: false
 ---
 
+---
+title: "Fixing npm Commands Blocked by PowerShell"
+date: "2026-12-21"
+draft: false
+---
+
 ## The problem
-- PowerShell blocked npm.ps1 because of its execution policy.
-- The npm test command could not run normally.
+
+While working on my `site-and-outreach` project on December 20, 2026, I encountered an error when running npm commands in the PowerShell terminal. The command `npm test -- projects` failed because PowerShell blocked the `npm.ps1` script due to its execution policy.
+
+At first, I thought there might be a problem with npm installation or my project configuration. However, the error specifically mentioned PowerShell's script execution policy.
 
 ## What I tried
-- Ran npm test -- projects.
-- Checked why PowerShell blocked the command.
-- Avoided changing the system execution policy.
+
+My first attempt was to run the test command normally:
+
+```powershell
+npm test -- projects
+```
+
+I checked the error and realised that PowerShell was trying to execute `npm.ps1`. I did not want to change the system execution policy just to run my project tests.
 
 ## The fix
-- Use npm.cmd instead of npm.
-- Run the test command again.
-- Confirm that all four tests pass.
+
+I found that I could use the Windows command file `npm.cmd` instead.
+
+I ran:
+
+```powershell
+npm.cmd test -- projects
+```
+
+The test runner started successfully and all four tests passed.
 
 ## What I learned
-- Windows provides npm.cmd as an alternative.
+
+The issue was not caused by npm being broken. PowerShell was blocking the npm PowerShell script. Using `npm.cmd` allowed me to run the command without changing the system execution policy.
