@@ -67,8 +67,3 @@ Another thing I learned is to read terminal error messages carefully. The `ENOSP
 **Note about environment variables**
 
 The environment variables TEMP, TMP, and PLAYWRIGHT_BROWSERS_PATH were set only for the current PowerShell session. When I opened a new terminal, I needed to set them again before running Playwright commands.
-## Verification
-
-After moving the browser and temporary installation files to the E: drive, I confirmed that Chromium was installed successfully. The `npm.cmd run design-check` command also completed and generated `design-report.json`.
-
-This confirmed that the storage issue was resolved and I could continue checking my website pages.
