@@ -6,7 +6,7 @@ draft: false
  
  ## The problem
 
-On December 20, 2026, my Playwright design check failed in the site-and-outreach project. Playwright required Chromium to open the website and test its pages. However, my project was saved on the E: drive, but Playwright was trying to install Chromium in its default location on the C: drive. My C: drive had very little free space, so the browser installation failed. The terminal showed an `ENOSPC: no space left on device` error. I tried installing Chromium again, but the same problem happened.
+On December 22, 2026, my Playwright design check failed in the site-and-outreach project. Playwright required Chromium to open the website and test its pages. However, my project was saved on the E: drive, but Playwright was trying to install Chromium in its default location on the C: drive. My C: drive had very little free space, so the browser installation failed. The terminal showed an `ENOSPC: no space left on device` error. I tried installing Chromium again, but the same problem happened.
 
 ## What I tried
 
@@ -66,4 +66,6 @@ This experience taught me that checking available storage space is important bef
 Next time, before installing Playwright or another development tool, I will check the available space on my drives. I will also check the default installation location of the tool instead of assuming that it will automatically use the same drive as my project.
 
 Another thing I learned is to read terminal error messages carefully. The `ENOSPC` error clearly indicated a storage problem. Instead of repeatedly running the same command, I should investigate the error first and then choose the correct solution. 
-**Note:** The environment variables `TEMP`, `TMP`, and `PLAYWRIGHT_BROWSERS_PATH` were set only for the current PowerShell session. When I opened a new terminal, I needed to set them again before running Playwright commands.
+**Note about environment variables**
+
+The environment variables TEMP, TMP, and PLAYWRIGHT_BROWSERS_PATH were set only for the current PowerShell session. When I opened a new terminal, I needed to set them again before running Playwright commands.
